@@ -15,7 +15,6 @@ Here are some ideas to get you started:
 <p align="center"> <a href="#portugues">🇧🇷 Português</a> &nbsp;·&nbsp; <a href="#english">🇺🇸 English</a> </p>
 
 </br>
-</br>
 
 <p align="center"><a id="portugues"> 🇧🇷 Português</a> <br/> </p>
 
