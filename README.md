@@ -70,6 +70,10 @@ Meu primeiro projeto com HTML, CSS e JavaScript em arquivos separados. Uma aplic
 Simples, mas muito importante para minha jornada: foi onde comecei a compreender o DOM e a separação de responsabilidades na prática.
 
 ### Vamos nos conectar? 💜
+  <a href="https://www.linkedin.com/in/luizacamposferreira/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>
 
 </br>
 
@@ -134,7 +138,10 @@ My first project built with separate HTML, CSS, and JavaScript files. It's a sim
 A simple project, but an important milestone in my journey: this is where I started understanding the DOM and the separation of responsibilities in practice.
 
 ### Let's connect! 💜
-
+  <a href="https://www.linkedin.com/in/luizacamposferreira/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>
 
 
 <div align="center">
