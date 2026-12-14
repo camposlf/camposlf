@@ -69,6 +69,11 @@ Meu primeiro projeto com HTML, CSS e JavaScript em arquivos separados. Uma aplic
 
 Simples, mas muito importante para minha jornada: foi onde comecei a compreender o DOM e a separação de responsabilidades na prática.
 
+**[Verificador de Idade](https://github.com/camposlf/verificador-idade)**
+
+Evolução do primeiro projeto, reaproveitando a estrutura HTML e criando uma lógica nova em JavaScript. A partir do ano de nascimento e do gênero informados, calcula a idade e retorna uma mensagem personalizada com uma imagem correspondente.
+Foi onde pratiquei validação condicional (if/else) e manipulação do DOM para atualizar texto e imagem dinamicamente.
+
 ### Vamos nos conectar? 💜
   <a href="https://www.linkedin.com/in/luizacamposferreira/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
@@ -136,6 +141,12 @@ I also value lighthearted, flexible, and collaborative environments. I believe t
 My first project built with separate HTML, CSS, and JavaScript files. It's a simple application that displays a greeting and an image based on the time of day.
 
 A simple project, but an important milestone in my journey: this is where I started understanding the DOM and the separation of responsibilities in practice.
+
+**[Age Checker](https://github.com/camposlf/verificador-idade)**
+
+An evolution of my first project, reusing the same HTML structure with new JavaScript logic. Based on the birth year and gender entered, it calculates the age and returns a personalized message along with a matching image.
+This is where I practiced conditional validation (if/else) and DOM manipulation to dynamically update text and images.
+
 
 ### Let's connect! 💜
   <a href="https://www.linkedin.com/in/luizacamposferreira/">
